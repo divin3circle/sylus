@@ -127,3 +127,10 @@
     @apply bg-primary text-white leading-loose;
   }
 }
+
+.text-outline {
+  -webkit-text-stroke: 1px #ffffff;
+}
+.text-outline-effect {
+  -webkit-text-stroke: 1px #00ff99;
+}
