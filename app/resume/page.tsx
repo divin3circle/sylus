@@ -62,7 +62,7 @@ const about = {
     {
       filedName: "Telegram",
       value: "@sylus_abel",
-      href: "t.me/sylus_abel",
+      href: "https://t.me/sylus_abel",
     },
     {
       filedName: "Location",

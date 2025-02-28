@@ -9,12 +9,8 @@ import {
 } from "@/components/ui/tooltip";
 import React, { useState } from "react";
 import "swiper/css";
-import { Swiper, SwiperSlide, useSwiper } from "swiper/react";
-import {
-  IconArrowDownLeft,
-  IconArrowDownRight,
-  IconBrandGithub,
-} from "@tabler/icons-react";
+import { Swiper, SwiperSlide } from "swiper/react";
+import { IconArrowDownRight, IconBrandGithub } from "@tabler/icons-react";
 import Link from "next/link";
 import Image from "next/image";
 

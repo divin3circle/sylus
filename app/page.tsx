@@ -22,13 +22,15 @@ export default function Home() {
               create impactful solutions.
             </p>
             <div className="flex flex-col items-center md:flex-row gap-8">
-              <Button
-                className="uppercase flex items-center gap-2"
-                variant="outline"
-              >
-                <span>Resume</span>
-                <IconDownload size={20} />
-              </Button>
+              <a href="Sylus_Abel_Resume.pdf" download>
+                <Button
+                  className="uppercase flex items-center gap-2"
+                  variant="outline"
+                >
+                  <span>Resume</span>
+                  <IconDownload size={20} />
+                </Button>
+              </a>
               <div className="mb-8 md:mb-0 ">
                 <Socials
                   containerStyles="flex gap-6"

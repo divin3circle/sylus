@@ -15,7 +15,7 @@ function Header() {
         </Link>
         <div className="hidden md:flex justify-center gap-8">
           <Navbar />
-          <Link href="/contact">
+          <Link href="https://t.me/sylus_abel">
             <Button>Let{"'"}s Chat</Button>
           </Link>
         </div>
