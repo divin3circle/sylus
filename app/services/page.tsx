@@ -10,25 +10,25 @@ const services = [
     num: "01",
     title: "Frontend Development",
     desc: "I build fast, responsive, and scalable web applications using modern technologies.",
-    href: "",
+    href: "/work",
   },
   {
     num: "02",
     title: "Mobile Development",
     desc: "I develop cross-platform mobile applications using React Native with Expo.",
-    href: "",
+    href: "/work",
   },
   {
     num: "03",
     title: "Blockchain & Web3",
     desc: "I create decentralized applications and smart contracts on EVM blockchains.",
-    href: "",
+    href: "/work",
   },
   {
     num: "04",
     title: "Embedded Systems",
     desc: "I write C code for microcontrollers and microprocessors to build embedded devices.",
-    href: "",
+    href: "/work",
   },
 ];
 
