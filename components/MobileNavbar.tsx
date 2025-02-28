@@ -37,7 +37,7 @@ function MobileNavbar() {
         <IconCode size={44} />
       </SheetTrigger>
       <SheetContent className="flex flex-col gap-4 bg-accent-foreground">
-        <div className="mt-32 mb-40 text-center text-2xl">
+        <div className="mt-32 mb-20 text-center text-2xl">
           <Link href="/">
             <h1 className="text-3xl md:text-4xl font-semibold">
               Sylus<span className="text-accent">.</span>
