@@ -1,10 +1,190 @@
-import React from "react";
+"use client";
 
+import { motion } from "framer-motion";
+import {
+  Tooltip,
+  TooltipContent,
+  TooltipProvider,
+  TooltipTrigger,
+} from "@/components/ui/tooltip";
+import React, { useState } from "react";
+import "swiper/css";
+import { Swiper, SwiperSlide } from "swiper/react";
+import { IconArrowDownRight, IconBrandGithub } from "@tabler/icons-react";
+import Link from "next/link";
+import Image from "next/image";
+import WorkSliders from "@/components/WorkSliders";
+
+const projects = [
+  {
+    num: "01",
+    category: "Blockchain & Web3",
+    title: "The ChamaDAO Landing Page",
+    desc: "Landing page UI design for a decentralized finance application.",
+    img: "/project0.png",
+    href: "https://www.thechamadao.xyz/",
+    stack: [
+      {
+        name: "React",
+      },
+      {
+        name: "Solidity",
+      },
+      {
+        name: "Web3.js",
+      },
+    ],
+    github: "https://github.com/Chama-DAO",
+  },
+  {
+    num: "02",
+    category: "Web Development",
+    title: "PamojaFI",
+    desc: "Landing page for a hackathon project - a decentralized agricultural finance platform.",
+    img: "/project1.png",
+    href: "/https://pamoja-fi.vercel.app/",
+    stack: [
+      {
+        name: "React",
+      },
+      {
+        name: "Tailwind CSS",
+      },
+      {
+        name: "Next.js",
+      },
+    ],
+    github: "https://github.com/divin3circle/pamojaFi",
+  },
+  {
+    num: "03",
+    category: "Mobile Development",
+    title: "Fantasy Manager",
+    desc: "Mobile application for in-depth fantasy football data overview",
+    img: "/project4.webp",
+    href: "https://github.com/divin3circle/fanatsyManager",
+    stack: [
+      {
+        name: "React Native",
+      },
+      {
+        name: "Expo",
+      },
+      {
+        name: "Firebase",
+      },
+      {
+        name: "Node.js",
+      },
+    ],
+    github: "https://github.com/divin3circle/fanatsyManager",
+  },
+];
 function Work() {
+  const [currentProject, setCurrentProject] = useState(projects[0]);
+
+  interface SwiperInstance {
+    activeIndex: number;
+  }
+
+  const handleSlideChange = (swiper: SwiperInstance): void => {
+    const currIndex = swiper.activeIndex;
+    setCurrentProject(projects[currIndex]);
+  };
   return (
-    <div>
-      <h1>Work page</h1>
-    </div>
+    <motion.div
+      initial={{ opacity: 0 }}
+      animate={{
+        opacity: 1,
+        transition: {
+          delay: 2.4,
+          duration: 0.4,
+          ease: "easeIn",
+        },
+      }}
+      className="min-h-[80vh] flex flex-col justify-center py-12 md:py-0 overflow-hidden"
+    >
+      <div className="mx-auto my-0 max-w-[1240px] w-[400px] md:w-full">
+        <div className="flex flex-col md:flex-row md:gap-[30px] mx-2 w-auto">
+          <div className=" md:w-[50%] md:h-[460px] flex flex-col md:justify-between order-2 md:order-none">
+            <div className="flex flex-col gap-[30px] h-[50%]">
+              <div className="text-8xl leading-none font-extrabold text-transparent text-outline ">
+                {currentProject.num}
+              </div>
+              <h2 className="text-[32px] font-bold leading-none text-white group-hover:text-accent transition-all duration-500 ">
+                {currentProject.category}
+              </h2>
+              <p className="text-white/60 mx-2 md:mx-0">
+                {currentProject.desc}
+              </p>
+              <ul className="flex gap-2 mx-2 md:mx-0">
+                {currentProject.stack.map((stack, index) => (
+                  <li key={index} className="text-accent">
+                    {stack.name}
+                    {index !== currentProject.stack.length - 1 && ","}
+                  </li>
+                ))}
+              </ul>
+
+              <div className="flex items-center gap-4">
+                <Link href={currentProject.href}>
+                  <TooltipProvider delayDuration={100}>
+                    <Tooltip>
+                      <TooltipTrigger className="w-[70px] h-[70px] rounded-full bg-white/5 flex justify-center items-center group">
+                        <IconArrowDownRight
+                          className="text-white text-3xl group-hover:text-accent group-hover:-rotate-45 transition-all duration-500"
+                          size={24}
+                        />
+                      </TooltipTrigger>
+                      <TooltipContent>View Project</TooltipContent>
+                    </Tooltip>
+                  </TooltipProvider>
+                </Link>
+                <Link href={currentProject.github}>
+                  <TooltipProvider delayDuration={100}>
+                    <Tooltip>
+                      <TooltipTrigger className="w-[70px] h-[70px] rounded-full bg-white/5 flex justify-center items-center group">
+                        <IconBrandGithub
+                          className="text-white text-3xl group-hover:text-accent group-hover:animate-bounce transition-all duration-500"
+                          size={24}
+                        />
+                      </TooltipTrigger>
+                      <TooltipContent>Github Repository</TooltipContent>
+                    </Tooltip>
+                  </TooltipProvider>
+                </Link>
+              </div>
+            </div>
+          </div>
+          <div className="w-full md:w-[50%]">
+            <Swiper
+              spaceBetween={30}
+              slidesPerView={1}
+              onSlideChange={handleSlideChange}
+              className="md:h-[520px] mb-12"
+            >
+              {projects.map((project, index) => (
+                <SwiperSlide key={index} className="w-1/2">
+                  <div className="h-[460px] relative group flex justify-center items-center">
+                    <div className="absolute top-0 bottom-0 w-full overflow-hidden h-full bg-black/20 z-10"></div>
+                    <div className="relative w-full h-full">
+                      <Image
+                        src={project.img}
+                        alt={project.title}
+                        quality={100}
+                        priority
+                        fill
+                        className="object-cover rounded-lg w-[50%]"
+                      />
+                    </div>
+                  </div>
+                </SwiperSlide>
+              ))}
+            </Swiper>
+          </div>
+        </div>
+      </div>
+    </motion.div>
   );
 }
 
