@@ -9,11 +9,14 @@ import {
 } from "@/components/ui/tooltip";
 import React, { useState } from "react";
 import "swiper/css";
-import { Swiper, SwiperSlide } from "swiper/react";
-import { IconArrowDownRight, IconBrandGithub } from "@tabler/icons-react";
+import { Swiper, SwiperSlide, useSwiper } from "swiper/react";
+import {
+  IconArrowDownLeft,
+  IconArrowDownRight,
+  IconBrandGithub,
+} from "@tabler/icons-react";
 import Link from "next/link";
 import Image from "next/image";
-import WorkSliders from "@/components/WorkSliders";
 
 const projects = [
   {
@@ -165,7 +168,7 @@ function Work() {
             >
               {projects.map((project, index) => (
                 <SwiperSlide key={index} className="w-1/2">
-                  <div className="h-[460px] relative group flex justify-center items-center">
+                  <div className="h-[460px] relative group flex justify-center items-center cursor-grabbing">
                     <div className="absolute top-0 bottom-0 w-full overflow-hidden h-full bg-black/20 z-10"></div>
                     <div className="relative w-full h-full">
                       <Image
@@ -180,6 +183,9 @@ function Work() {
                   </div>
                 </SwiperSlide>
               ))}
+              <div className="flex justify-between items-center z-20 mt-4">
+                <p className="text-white/60">Swipe to view more</p>
+              </div>
             </Swiper>
           </div>
         </div>
