@@ -15,19 +15,19 @@ const services = [
   {
     num: "02",
     title: "Mobile Development",
-    desc: "I develop cross-platform mobile applications using React Native with Expo.",
+    desc: "I develop cross-platform mobile applications using SwiftUI and React Native with Expo.",
     href: "/work",
   },
   {
     num: "03",
     title: "Blockchain & Web3",
-    desc: "I create decentralized applications and smart contracts on EVM blockchains.",
+    desc: "I create decentralized applications and write smart contracts with Typescript, Go and Solidity.",
     href: "/work",
   },
   {
     num: "04",
     title: "Embedded Systems",
-    desc: "I write C code for microcontrollers and microprocessors to build embedded devices.",
+    desc: "I write C and tiny GO code for microcontrollers and microprocessors to build embedded devices.",
     href: "/work",
   },
 ];

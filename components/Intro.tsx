@@ -3,8 +3,9 @@ import { FlipWords } from "./ui/flip-words";
 
 export function IntroText() {
   const words = [
-    "Software Developer",
-    "Frontend Engineer",
+    "Software Engineer",
+    "Frontend Developer",
+    "iOS Developer",
     "Blockchain & Web3 Developer",
   ];
 

@@ -13,11 +13,11 @@ const stats = [
     text: "Projects Completed",
   },
   {
-    value: 5,
+    value: 15,
     text: "Technologies Used",
   },
   {
-    value: 490,
+    value: 4545,
     text: "Github Contributions",
   },
 ];
@@ -39,9 +39,8 @@ function Stats() {
                 className="text-3xl md:text-6xl font-extrabold"
               />
               <p
-                className={`${
-                  stat.text.length < 15 ? "max-w-[100px]" : "max-w-[150px]"
-                } leading-snug text-white/80`}
+                className={`${stat.text.length < 15 ? "max-w-[100px]" : "max-w-[150px]"
+                  } leading-snug text-white/80`}
               >
                 {stat.text}
               </p>

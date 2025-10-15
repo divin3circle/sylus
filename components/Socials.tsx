@@ -14,7 +14,7 @@ const socialsLinks = [
   },
   {
     icon: IconBrandTwitter,
-    path: "https://x.com/0xsylusabel",
+    path: "https://x.com/the_sylus",
   },
   {
     icon: IconBrandLinkedin,

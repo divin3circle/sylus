@@ -26,7 +26,7 @@ import Link from "next/link";
 const about = {
   name: "Sylus Abel",
   description:
-    "I'm a frontend developer with a passion for building beautiful and functional user interfaces. I also have experience in solidity smart contract development and embedded sytems programming.",
+    "I'm a software developer experienced in building beautiful and functional user interfaces. I also have experience in smart contract development using Go, Typescript & Solidity. My passion lies in embedded systems an low level programming.",
   info: [
     {
       filedName: "Name",
@@ -84,8 +84,8 @@ const expData = {
       period: "2023 Aug - 2024 Jan",
     },
     {
-      company: "Nanak Crankshaft",
-      position: "Mechanical Engineer attaché",
+      company: "ICP Hub Kenya",
+      position: "Dveloper Relations Intern",
       period: "2025 Jan - 2024 May",
     },
     {

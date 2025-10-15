@@ -17,51 +17,60 @@ import Image from "next/image";
 const projects = [
   {
     num: "01",
-    category: "Blockchain & Web3",
-    title: "The ChamaDAO Landing Page",
-    desc: "Landing page UI design for a decentralized finance application.",
-    img: "/project0.png",
-    href: "https://www.thechamadao.xyz/",
+    category: "NHX Finance",
+    title: "NHX Finance",
+    desc: "NHX aims to low entry barriers for retail investors, enabling 24/5 with global tradability, compounded returns, and diversification.",
+    img: "/nhx.png",
+    href: "https://nhx-frontend.vercel.app/",
     stack: [
       {
-        name: "React",
+        name: "NextJS",
       },
       {
-        name: "Solidity",
+        name: "TailwindCSS",
       },
       {
-        name: "Web3.js",
+        name: "Shadcn UI",
+      },
+      {
+        name: "React Query",
+      },
+      {
+        name: "Typescript",
       },
     ],
-    github: "https://github.com/Chama-DAO",
+    github: "https://github.com/nhx-finance",
   },
   {
     num: "02",
-    category: "Web Development",
-    title: "PamojaFI",
-    desc: "Landing page for a hackathon project - a decentralized agricultural finance platform.",
-    img: "/project1.png",
-    href: "/https://pamoja-fi.vercel.app/",
+    category: "Orcus",
+    title: "Orcus",
+    desc: "With Orcus you business can accept crypto payments from customers all over the world at insanely low fees and at unimaginable speeds.",
+    img: "/orcus.png",
+    href: "https://orcus-mu.vercel.app/",
     stack: [
       {
-        name: "React",
+        name: "Docker",
       },
       {
-        name: "Tailwind CSS",
+        name: "Go",
       },
       {
         name: "Next.js",
       },
+      {
+        name: "React Native",
+      },
     ],
-    github: "https://github.com/divin3circle/pamojaFi",
+    github: "https://github.com/divin3circle/orcus",
   },
   {
     num: "03",
     category: "Mobile Development",
-    title: "Fantasy Manager",
-    desc: "Mobile application for in-depth fantasy football data overview",
-    img: "/project4.webp",
-    href: "https://github.com/divin3circle/fanatsyManager",
+    title: "Orcus Mobile",
+    desc: "With Orcus mobile app you can pay instantly with crypto on the fastest, most secure network. Your money, your way.",
+    img: "/app-orcus.png",
+    href: "https://expo.dev/accounts/sylus.abel/projects/orcus-app/builds/530e3726-3788-4c69-a194-fc81da724b6d",
     stack: [
       {
         name: "React Native",
@@ -70,13 +79,13 @@ const projects = [
         name: "Expo",
       },
       {
-        name: "Firebase",
+        name: "Typescript",
       },
       {
-        name: "Node.js",
+        name: "Reanimated",
       },
     ],
-    github: "https://github.com/divin3circle/fanatsyManager",
+    github: "https://github.com/divin3circle/orcus-app",
   },
 ];
 function Work() {
@@ -173,7 +182,7 @@ function Work() {
                         quality={100}
                         priority
                         fill
-                        className="object-cover rounded-lg w-[50%]"
+                        className="object-cover rounded-xl w-[50%]"
                       />
                     </div>
                   </div>
