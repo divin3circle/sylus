@@ -17,12 +17,12 @@ export default function Home() {
               Hello, I{"'"}m <span className="text-accent">Sylus Abel</span>
             </h1>
             <p className="lg:max-w-[500px] max-w-[400px] mb-9 text-white/80">
-              I excel at crafting immersive digital experiences, blending
-              diverse programming expertise with innovative technologies to
-              create impactful solutions.
+              Software engineer with 5+ years of experience building web,
+              mobile, and backend-integrated products — from payment platforms
+              and REST APIs to native iOS apps with Swift and SwiftUI.
             </p>
             <div className="flex flex-col items-center md:flex-row gap-8">
-              <a href="Sylus_Abel_Resume.pdf" download>
+              <a href="/Sylus_Abel_Resume.pdf" download>
                 <Button
                   className="uppercase flex items-center gap-2"
                   variant="outline"

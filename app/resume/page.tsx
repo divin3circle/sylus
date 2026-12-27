@@ -10,13 +10,18 @@ import {
 } from "@/components/ui/tooltip";
 import { ScrollArea } from "@/components/ui/scroll-area";
 import { motion } from "framer-motion";
-import { FaReact, FaEthereum, FaNodeJs } from "react-icons/fa";
+import { FaReact, FaNodeJs, FaGitAlt } from "react-icons/fa";
 import { TbBrandReactNative } from "react-icons/tb";
 import {
-  SiSolidity,
   SiTailwindcss,
   SiExpo,
   SiTypescript,
+  SiJavascript,
+  SiSwift,
+  SiPostgresql,
+  SiExpress,
+  SiGo,
+  SiJest,
   SiDocker,
 } from "react-icons/si";
 import { RiNextjsFill } from "react-icons/ri";
@@ -26,48 +31,52 @@ import Link from "next/link";
 const about = {
   name: "Sylus Abel",
   description:
-    "I'm a software developer experienced in building beautiful and functional user interfaces. I also have experience in smart contract development using Go, Typescript & Solidity. My passion lies in embedded systems an low level programming.",
+    "Software engineer with 5+ years of experience building and improving web, mobile, and backend-integrated products. Experienced in TypeScript/JavaScript, React and React Native, REST APIs, SQL, and Spring Boot, with practical work spanning payment integrations, production issue diagnosis, application performance, automated testing, and cross-functional delivery. Also builds native iOS applications with Swift and SwiftUI. Combines product-minded engineering with technical communication and developer education.",
   info: [
     {
-      filedName: "Name",
+      fieldName: "Name",
       value: "Sylus Abel",
-      href: "/",
     },
     {
-      filedName: "Phone",
+      fieldName: "Phone",
       value: "+254 701 838 690",
       href: "tel:+254701838690",
     },
     {
-      filedName: "Email",
+      fieldName: "Email",
       value: "sylus.abel@icloud.com",
       href: "mailto:sylus.abel@icloud.com",
     },
-
     {
-      filedName: "Experience",
-      value: "3 years",
+      fieldName: "Experience",
+      value: "5+ years",
       href: "/work",
     },
     {
-      filedName: "Languages",
+      fieldName: "Languages",
       value: "English, Swahili",
-      href: "/",
     },
     {
-      filedName: "Github",
+      fieldName: "GitHub",
       value: "divin3circle",
       href: "https://github.com/divin3circle",
+      external: true,
     },
     {
-      filedName: "Telegram",
+      fieldName: "LinkedIn",
+      value: "sylus-abel",
+      href: "https://www.linkedin.com/in/sylus-abel/",
+      external: true,
+    },
+    {
+      fieldName: "Telegram",
       value: "@sylus_abel",
       href: "https://t.me/sylus_abel",
+      external: true,
     },
     {
-      filedName: "Location",
+      fieldName: "Location",
       value: "Nairobi, Kenya",
-      href: "/",
     },
   ],
 };
@@ -76,27 +85,43 @@ const expData = {
   icon: "/work.png",
   title: "My Experience",
   description:
-    "I have 3 years of experience in frontend development, blockchain development, and embedded systems programming.",
+    "5+ years of experience building web, mobile, and backend-integrated products across payments, mentoring platforms, and developer education.",
   experience: [
     {
-      company: "Mentolst",
-      position: "Junior Frontend Engineer",
-      period: "2023 Aug - 2024 Jan",
+      company: "Stratosphere Network",
+      position: "Software Engineer",
+      period: "Jan 2025 – Jan 2026",
+      location: "Hong Kong, China · Remote",
+      highlights: [
+        "Delivered product features across React and React Native for a wallet and payments product, collaborating with design and backend engineering in a distributed team.",
+        "Redesigned the Sphere Wallet experience for local-currency payments, integrating Apple Pay, Google Pay, and mobile-money providers.",
+        "Investigated integration issues across payment providers and backend services, reproducing problems and coordinating fixes across application layers.",
+        "Built a tokenization platform interface for Amazon store owners and supported onboarding of 10 merchants.",
+        "Contributed to a UI/UX redesign that helped the company secure $5M in funding from Berachain VCs.",
+      ],
+    },
+    {
+      company: "Mentorlst (SpaceYaTech)",
+      position: "Software Engineering",
+      period: "Jun 2024 – Dec 2024",
+      location: "Nairobi, Kenya",
+      highlights: [
+        "Built and maintained features for a peer-to-peer mentoring platform serving 200+ mentors and mentees, including real-time chat and Twilio video-streaming UI for up to 50 concurrent users.",
+        "Introduced TanStack Query for asynchronous data fetching, caching, and server-state management, reducing wait times by 50% and unnecessary database calls by 70%.",
+        "Improved frontend performance by migrating the SpaceYaTech homepage to React 18, Tailwind CSS, and Framer Motion.",
+        "Created a React Native/Expo starter project as an open-source learning resource and wrote reusable technical guidance.",
+      ],
     },
     {
       company: "ICP Hub Kenya",
-      position: "Dveloper Relations Intern",
-      period: "2025 Jan - 2024 May",
-    },
-    {
-      company: "The ChamaDAO",
-      position: "Co-founder",
-      period: "2025 August - Present",
-    },
-    {
-      company: "Quvault",
-      position: "Frontend Engineer",
-      period: "2025 Feb - Present",
+      position: "Developer Relations",
+      period: "Dec 2023 – Jun 2024",
+      location: "Nairobi, Kenya",
+      highlights: [
+        "Trained and supported 1,000+ developers across Kenyan universities through technical workshops, mentoring, and practical debugging sessions.",
+        "Created starter templates, example projects, and technical documentation for TypeScript and decentralized application workflows.",
+        "Helped developers diagnose implementation and tooling issues and communicated technical concepts to audiences with different experience levels.",
+      ],
     },
   ],
 };
@@ -105,80 +130,94 @@ const educationData = {
   icon: "/education.png",
   title: "My Education",
   description:
-    "I'm pursuing a Bachelor's degree in Mechanical Engineering from the University of Dedan Kimathi and multiple Frontend accreditations.",
+    "BSc Mechanical Engineering from Dedan Kimathi University of Science & Technology, alongside technical leadership and certifications.",
   education: [
     {
-      institution: "Dedan Kimathi University",
-      position: "Bachelor's degree in Mechanical Engineering",
-      period: "2021 September - Present",
+      institution: "Dedan Kimathi University of Science & Technology",
+      position: "BSc Mechanical Engineering",
+      period: "2021 – 2026",
+      location: "Nyeri, Kenya",
+      details:
+        "Relevant coursework: Object-Oriented Programming, C Programming, Microprocessors, Numerical Methods.",
     },
     {
-      institution: "Cyfrin Updraft",
-      position: "Smart Contract Development with Foundry",
-      period: "2024 April - June",
+      institution: "Certification",
+      position: "Hashgraph Developer",
+      period: "Credential",
     },
     {
-      institution: "Andela",
-      position: "React Developer Nanodegree",
-      period: "2023 August - October",
+      institution: "Certification",
+      position: "Building RESTful APIs with Express",
+      period: "Credential",
     },
     {
-      institution: "FreeCodeCamp",
-      position: "Javascript Algorithms and Data Structures",
-      period: "2023 May - June",
+      institution: "Certification",
+      position: "JavaScript Data Structures & Algorithms",
+      period: "Credential",
     },
     {
-      institution: "ALX",
-      position: "Software Engineering",
-      period: "2022 November - 2023 March",
+      institution: "Certification",
+      position: "Andela React Learning Program",
+      period: "Credential",
     },
   ],
+  leadership: [
+    "Web Development Lead, Tech Lead Community",
+    "AWS Campus Ambassador",
+    "Microsoft Learn Student Ambassador",
+  ],
 };
+
 const skillSet = {
   icon: "/skills.png",
   title: "Technologies & Skills",
   description:
-    "I have experience in a wide range of frontend & blockchain technologies and tools. Here are a few of them.",
+    "Web, mobile, native iOS, and backend-integrated engineering skills spanning automated testing, debugging, and product delivery.",
   skills: [
+    { name: "TypeScript", icon: <SiTypescript /> },
+    { name: "JavaScript", icon: <SiJavascript /> },
+    { name: "Swift", icon: <SiSwift /> },
+    { name: "React", icon: <FaReact /> },
+    { name: "React Native", icon: <TbBrandReactNative /> },
+    { name: "Next.js", icon: <RiNextjsFill /> },
+    { name: "Expo", icon: <SiExpo /> },
+    { name: "Node.js", icon: <FaNodeJs /> },
+    { name: "Express", icon: <SiExpress /> },
+    { name: "Go", icon: <SiGo /> },
+    { name: "PostgreSQL", icon: <SiPostgresql /> },
+    { name: "Jest", icon: <SiJest /> },
+    { name: "Docker", icon: <SiDocker /> },
+    { name: "Tailwind CSS", icon: <SiTailwindcss /> },
+    { name: "Git & GitHub", icon: <FaGitAlt /> },
+  ],
+  categories: [
     {
-      name: "React",
-      icon: <FaReact />,
+      label: "Languages",
+      items: "TypeScript, JavaScript, Swift, SQL, Go (developing), C",
     },
     {
-      name: "React Native",
-      icon: <TbBrandReactNative />,
+      label: "Backend & Data",
+      items:
+        "Node.js, Express, Gin-Gonic (Golang), REST APIs, PostgreSQL, relational data modeling, API integration",
     },
     {
-      name: "Next.js",
-      icon: <RiNextjsFill />,
+      label: "Web & Mobile",
+      items: "React, React Native, Next.js, Swift, SwiftUI, UIKit, Expo",
     },
     {
-      name: "Node.js",
-      icon: <FaNodeJs />,
+      label: "Testing & Reliability",
+      items:
+        "Jest, unit and integration testing, Swift Testing, XCTest, regression testing, debugging, error handling, performance analysis",
     },
     {
-      name: "Typescript",
-      icon: <SiTypescript />,
+      label: "Engineering Practices",
+      items:
+        "Git/GitHub, code review workflows, CI/CD concepts, Docker, Azure, technical documentation, Agile collaboration",
     },
     {
-      name: "Solidity",
-      icon: <SiSolidity />,
-    },
-    {
-      name: "Ethereum",
-      icon: <FaEthereum />,
-    },
-    {
-      name: "Docker",
-      icon: <SiDocker />,
-    },
-    {
-      name: "Expo",
-      icon: <SiExpo />,
-    },
-    {
-      name: "Tailwind CSS",
-      icon: <SiTailwindcss />,
+      label: "Product Delivery",
+      items:
+        "Cross-functional work with design and backend teams, production releases, user-focused UX, issue triage",
     },
   ],
 };
@@ -208,7 +247,7 @@ function Resume() {
             <TabsTrigger value="education">Education</TabsTrigger>
             <TabsTrigger value="skills">Skills</TabsTrigger>
           </TabsList>
-          <div className="min-h-[70vh] w-full ">
+          <div className="min-h-[70vh] w-full">
             <TabsContent
               value="about"
               className="w-full mx-2 text-center md:text-left"
@@ -218,19 +257,31 @@ function Resume() {
                   title="whoami"
                   titleClassName="md:text-4xl text-lg font-bold"
                 />
-                <p className="text-white/60 max-w-[600px] mx-auto lg:mx-0">
+                <p className="text-white/60 max-w-[660px] mx-auto lg:mx-0">
                   {about.description}
                 </p>
-                <ul className="grid grid-cols-1 md:grid-cols-2 gap-y-6 max-w-[620px] mx-auto lg:mx-0">
+                <ul className="grid grid-cols-1 md:grid-cols-2 gap-y-6 gap-x-8 max-w-[680px] mx-auto lg:mx-0">
                   {about.info.map((item, index) => (
-                    <Link
-                      href={item.href}
+                    <li
                       key={index}
                       className="flex items-center justify-center md:justify-start gap-4 mx-1"
                     >
-                      <span className="text-white/60">{item.filedName}</span>
-                      <span className="text-white text-lg">{item.value}</span>
-                    </Link>
+                      <span className="text-white/60">{item.fieldName}</span>
+                      {item.href ? (
+                        <Link
+                          href={item.href}
+                          target={item.external ? "_blank" : undefined}
+                          rel={
+                            item.external ? "noopener noreferrer" : undefined
+                          }
+                          className="text-white text-lg hover:text-accent transition-colors"
+                        >
+                          {item.value}
+                        </Link>
+                      ) : (
+                        <span className="text-white text-lg">{item.value}</span>
+                      )}
+                    </li>
                   ))}
                 </ul>
               </div>
@@ -241,24 +292,36 @@ function Resume() {
                   title="history"
                   titleClassName="md:text-4xl text-lg font-bold"
                 />
-                <p className="text-white/60 max-w-[600px] mx-auto md:mx-0">
+                <p className="text-white/60 max-w-[640px] mx-auto md:mx-0">
                   {expData.description}
                 </p>
-                <ScrollArea className="h-[400px]">
-                  <ul className="grid grid-cols-1 md:grid-cols-2 gap-[30px]">
+                <ScrollArea className="h-[460px] pr-4">
+                  <ul className="flex flex-col gap-6">
                     {expData.experience.map((exp, index) => (
                       <li
                         key={index}
-                        className="bg-[#232329] h-[184px] py-6 px-10 rounded-xl flex flex-col justify-center items-center md:items-start gap-1"
+                        className="bg-[#232329] py-6 px-8 rounded-xl flex flex-col justify-center items-start gap-3 text-left"
                       >
-                        <span className="text-accent">{exp.period}</span>
-                        <h3 className="text-lg max-w-[260px] min-h-[60px] text-center md:text-left">
+                        <div className="w-full flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1">
+                          <span className="text-accent text-sm">
+                            {exp.period}
+                          </span>
+                          <span className="text-white/50 text-xs">
+                            {exp.location}
+                          </span>
+                        </div>
+                        <h3 className="text-xl font-semibold text-white">
                           {exp.position}
                         </h3>
                         <div className="flex items-center gap-2">
-                          <div className="w-[6px] h-[7px] bg-accent rounded-full"></div>
-                          <p className="text-white/60 text-sm">{exp.company}</p>
+                          <div className="w-[6px] h-[6px] bg-accent rounded-full"></div>
+                          <p className="text-white/70 text-sm">{exp.company}</p>
                         </div>
+                        <ul className="list-disc pl-5 space-y-1.5 text-sm text-white/60 leading-relaxed">
+                          {exp.highlights.map((bullet, bulletIndex) => (
+                            <li key={bulletIndex}>{bullet}</li>
+                          ))}
+                        </ul>
                       </li>
                     ))}
                   </ul>
@@ -271,62 +334,108 @@ function Resume() {
                   title="cat->education"
                   titleClassName="md:text-4xl text-lg font-bold"
                 />
-                <p className="text-white/60 max-w-[600px] mx-auto md:mx-0">
+                <p className="text-white/60 max-w-[640px] mx-auto md:mx-0">
                   {educationData.description}
                 </p>
-                <ScrollArea className="h-[400px]">
-                  <ul className="grid grid-cols-1 md:grid-cols-2 gap-[30px] mx-2 lg:mx-0">
-                    {educationData.education.map((edu, index) => (
-                      <li
-                        key={index}
-                        className="bg-[#232329] h-[184px] py-6 px-10 rounded-xl flex flex-col justify-center items-center md:items-start gap-1"
-                      >
-                        <span className="text-accent">{edu.period}</span>
-                        <h3 className="text-lg max-w-[260px] min-h-[60px] text-center md:text-left">
-                          {edu.position}
-                        </h3>
-                        <div className="flex items-center gap-2">
-                          <div className="w-[6px] h-[7px] bg-accent rounded-full"></div>
-                          <p className="text-white/60 text-sm">
-                            {edu.institution}
-                          </p>
-                        </div>
-                      </li>
-                    ))}
-                  </ul>
+                <ScrollArea className="h-[460px] pr-4">
+                  <div className="flex flex-col gap-6 mx-2 lg:mx-0">
+                    <ul className="grid grid-cols-1 md:grid-cols-2 gap-6">
+                      {educationData.education.map((edu, index) => (
+                        <li
+                          key={index}
+                          className={`bg-[#232329] py-6 px-8 rounded-xl flex flex-col justify-center items-center md:items-start gap-2 ${
+                            index === 0 ? "md:col-span-2" : "min-h-[168px]"
+                          }`}
+                        >
+                          <div className="w-full flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1">
+                            <span className="text-accent text-sm">
+                              {edu.period}
+                            </span>
+                            {edu.location && (
+                              <span className="text-white/50 text-xs">
+                                {edu.location}
+                              </span>
+                            )}
+                          </div>
+                          <h3 className="text-lg font-semibold text-center md:text-left">
+                            {edu.position}
+                          </h3>
+                          <div className="flex items-center gap-2">
+                            <div className="w-[6px] h-[6px] bg-accent rounded-full"></div>
+                            <p className="text-white/60 text-sm">
+                              {edu.institution}
+                            </p>
+                          </div>
+                          {edu.details && (
+                            <p className="text-white/60 text-sm leading-relaxed text-left mt-1">
+                              {edu.details}
+                            </p>
+                          )}
+                        </li>
+                      ))}
+                    </ul>
+                    <div className="bg-[#232329] py-6 px-8 rounded-xl text-left">
+                      <span className="text-accent text-sm">Leadership</span>
+                      <ul className="list-disc pl-5 mt-2 space-y-1 text-sm text-white/70">
+                        {educationData.leadership.map((role, index) => (
+                          <li key={index}>{role}</li>
+                        ))}
+                      </ul>
+                    </div>
+                  </div>
                 </ScrollArea>
               </div>
             </TabsContent>
             <TabsContent value="skills" className="w-full">
               <div className="flex flex-col gap-[30px] mx-2 md:mx-0">
-                <div className="fle flex-col gap-[30px] text-center md:text-left">
-                  {" "}
+                <div className="flex flex-col gap-4 text-center md:text-left">
                   <AboutTypeWriter
                     title="console.log('skills');"
                     titleClassName="md:text-4xl text-lg font-bold"
                   />
-                  <p className="text-white/60 max-w-[600px] mx-auto md:mx-0 mt-8">
+                  <p className="text-white/60 max-w-[640px] mx-auto md:mx-0">
                     {skillSet.description}
                   </p>
                 </div>
-                <ul className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-[30px]">
-                  {skillSet.skills.map((skill, index) => (
-                    <li key={index}>
-                      <TooltipProvider delayDuration={100}>
-                        <Tooltip>
-                          <TooltipTrigger className="group w-full h-[150px] bg-[#232329] rounded-xl flex justify-center items-center">
-                            <div className="text-6xl group-hover:text-accent">
-                              {skill.icon}
-                            </div>
-                          </TooltipTrigger>
-                          <TooltipContent>
-                            <h3 className="text-lg font-bold">{skill.name}</h3>
-                          </TooltipContent>
-                        </Tooltip>
-                      </TooltipProvider>
-                    </li>
-                  ))}
-                </ul>
+                <ScrollArea className="h-[460px] pr-4">
+                  <div className="flex flex-col gap-8">
+                    <ul className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-4">
+                      {skillSet.skills.map((skill, index) => (
+                        <li key={index}>
+                          <TooltipProvider delayDuration={100}>
+                            <Tooltip>
+                              <TooltipTrigger className="group w-full h-[110px] bg-[#232329] rounded-xl flex justify-center items-center">
+                                <div className="text-4xl group-hover:text-accent transition-colors">
+                                  {skill.icon}
+                                </div>
+                              </TooltipTrigger>
+                              <TooltipContent>
+                                <h3 className="text-sm font-bold">
+                                  {skill.name}
+                                </h3>
+                              </TooltipContent>
+                            </Tooltip>
+                          </TooltipProvider>
+                        </li>
+                      ))}
+                    </ul>
+                    <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                      {skillSet.categories.map((category, index) => (
+                        <div
+                          key={index}
+                          className="bg-[#232329] p-5 rounded-xl flex flex-col gap-2 text-left"
+                        >
+                          <h3 className="text-accent text-sm font-semibold">
+                            {category.label}
+                          </h3>
+                          <p className="text-white/70 text-sm leading-relaxed">
+                            {category.items}
+                          </p>
+                        </div>
+                      ))}
+                    </div>
+                  </div>
+                </ScrollArea>
               </div>
             </TabsContent>
           </div>

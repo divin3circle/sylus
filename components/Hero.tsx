@@ -30,11 +30,11 @@ function Hero() {
           className="w-[298px] absolute h-[298px] md:w-[498px] md:h-[498px] flex items-center justify-center flex-col mix-blend-lighten"
         >
           <Image
-            src="/hero.png"
+            src="/profile.png"
             priority
             quality={100}
             fill
-            alt="hero"
+            alt="Sylus Abel"
             className="object-contain rounded-full"
           />
           <div className="absolute top-0 left-0 w-full h-full bg-gradient-to-b from-transparent to-primary  opacity-100"></div>

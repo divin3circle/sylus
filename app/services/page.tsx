@@ -8,26 +8,26 @@ import { motion } from "framer-motion";
 const services = [
   {
     num: "01",
-    title: "Frontend Development",
-    desc: "I build fast, responsive, and scalable web applications using modern technologies.",
+    title: "Web & Full-Stack Development",
+    desc: "I build fast, responsive web applications and backend-integrated products using TypeScript, React, Next.js, Node.js, Express, and REST APIs.",
     href: "/work",
   },
   {
     num: "02",
     title: "Mobile Development",
-    desc: "I develop cross-platform mobile applications using SwiftUI and React Native with Expo.",
+    desc: "I develop cross-platform and native iOS applications using React Native, Expo, Swift, SwiftUI, UIKit, and SwiftData.",
     href: "/work",
   },
   {
     num: "03",
-    title: "Blockchain & Web3",
-    desc: "I create decentralized applications and write smart contracts with Typescript, Go and Solidity.",
+    title: "Payments & API Integrations",
+    desc: "I integrate payment flows including Apple Pay, Google Pay, mobile money (M-Pesa), and stablecoins, and diagnose cross-service integration issues.",
     href: "/work",
   },
   {
     num: "04",
-    title: "Embedded Systems",
-    desc: "I write C and tiny GO code for microcontrollers and microprocessors to build embedded devices.",
+    title: "Testing & Developer Education",
+    desc: "I improve reliability with Jest, XCTest, and Swift Testing, and write clear technical documentation, starter templates, and hands-on workshops.",
     href: "/work",
   },
 ];

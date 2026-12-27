@@ -5,7 +5,8 @@ import CountUp from "react-countup";
 
 const stats = [
   {
-    value: 3,
+    value: 5,
+    suffix: "+",
     text: "Years of Experience",
   },
   {
@@ -14,6 +15,7 @@ const stats = [
   },
   {
     value: 15,
+    suffix: "+",
     text: "Technologies Used",
   },
   {
@@ -34,6 +36,7 @@ function Stats() {
             >
               <CountUp
                 end={stat.value}
+                suffix={stat.suffix}
                 duration={5}
                 delay={1}
                 className="text-3xl md:text-6xl font-extrabold"
